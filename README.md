@@ -1,6 +1,4 @@
-# Eliyas Shoukat
-
-Full-stack developer (BSc Computer Science, Heriot-Watt 2025). I build and ship AI-powered web and mobile products. Most of my own project code is private, so the live versions are linked below.
+Full-stack developer in Edinburgh. Most of my own code is private, so I link the live versions.
 
 ### Currently contributing to
 **[cherry](https://github.com/Cherry-CIC)** — an open-source app for buying and selling pre-loved clothes, where 100% of the money goes to charities the users choose. I contribute to its Node.js backend and Flutter app:
